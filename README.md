@@ -8,7 +8,10 @@ This platform allows users to:
 
 - dynamically generate quantum circuits, 
 
-- run simulations interactively, 
+- `quantum-algorithm-explorer/frontend/` - frontend app
+- `quantum-algorithm-explorer/backend/` - Python API server
+- `learn_qiskit/projects/Project1/Algorithms/` - source notebooks that inspired the backend refactor
+- `quantum-algorithm-explorer/backend/notebooks/` - runtime notebooks executed by the API
 
 - visualize outputs and histograms, 
 
@@ -18,7 +21,10 @@ The simulator is designed to provide an intuitive learning experience by combini
 
 - quantum circuit generation, 
 
-- simulation execution, 
+1. Open a terminal in `quantum-algorithm-explorer/frontend`
+2. Install dependencies: `npm install`
+3. Create a `.env` file from `.env.example` if needed
+4. Start the UI: `npm run dev`
 
 - educational explanations, 
 
